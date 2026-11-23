@@ -1,9 +1,9 @@
 # inbox
-/inbox/*
-!/inbox/.gitkeep
-!/inbox/assets/
-/inbox/assets/*
-!/inbox/assets/.gitkeep
+#/inbox/*
+#!/inbox/.gitkeep
+#!/inbox/assets/
+#/inbox/assets/*
+#!/inbox/assets/.gitkeep
 
 # Agents
 .antigravitycli/
