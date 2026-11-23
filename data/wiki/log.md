@@ -446,3 +446,16 @@
 - Оновлено: [mehasvit](concepts/mehasvit.md)
 - Оновлено: [informatsiia](concepts/informatsiia.md)
 - Оновлено: [index.md](index.md)
+
+## [2026-11-23] ingest | Додано: Що таке термоядерний синтез. Енергія зірок у космосі та на Землі. Науково-популярна лекція.
+- Оброблено: [termoiadernyi-syntez](../raw/2026-11-23/termoiadernyi-syntez.md)
+- Створено: [termoiadernyi-syntez](concepts/termoiadernyi-syntez.md)
+- Створено: [plazma](concepts/plazma.md)
+- Створено: [iter](entities/iter.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [georhii-hamov](entities/georhii-hamov.md)
+- Оновлено: [zmeneshennia-atoma](concepts/zmeneshennia-atoma.md)
+- Оновлено: [masa](concepts/masa.md)
+- Оновлено: [mehasvit](concepts/mehasvit.md)
+- Оновлено: [lazery](concepts/lazery.md)
+- Оновлено: [index.md](index.md)
