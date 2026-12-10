@@ -539,3 +539,8 @@
 - Оновлено: [svidomist](concepts/svidomist.md)
 - Оновлено: [chas](concepts/chas.md)
 - Оновлено: [index.md](index.md)
+
+
+## [2026-12-10] ingest | Додано: Чи є в квантовій механіці місце для Бога? Фізик Михайло Висоцький. Релігія і наука | Страшно розумно
+- Оброблено: [interviu-bbc-strashno-rozumno-nauka-i-relihiia](../raw/2026-12-10/interviu-bbc-strashno-rozumno-nauka-i-relihiia.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
