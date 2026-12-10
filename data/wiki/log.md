@@ -554,3 +554,15 @@
 - Оновлено: [entropiia](concepts/entropiia.md)
 - Оновлено: [shtuchnyi-intelekt](concepts/shtuchnyi-intelekt.md)
 - Оновлено: [index.md](index.md)
+
+
+## [2026-12-10] ingest | Додано: Що наука знає про Бога? Відомий український фізик відповідає на головні запитання людства
+- Оброблено: [interviu-lb-live-shcho-nauka-znaie-pro-boha](../raw/2026-12-10/interviu-lb-live-shcho-nauka-znaie-pro-boha.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [naukovyi-metod](concepts/naukovyi-metod.md)
+- Оновлено: [psevdonauka](concepts/psevdonauka.md)
+- Оновлено: [kvantovyi-mystytsyzm](concepts/kvantovyi-mystytsyzm.md)
+- Оновлено: [mahichni-chysla-vsesvitu](concepts/mahichni-chysla-vsesvitu.md)
+- Оновлено: [masa](concepts/masa.md)
+- Оновлено: [teoriia-velykoho-vybukhu](concepts/teoriia-velykoho-vybukhu.md)
+- Оновлено: [index.md](index.md)
