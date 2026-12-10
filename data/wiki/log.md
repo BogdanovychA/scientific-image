@@ -489,3 +489,11 @@
 - Оновлено: [kvantova-kartyna-svitu](concepts/kvantova-kartyna-svitu.md)
 - Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
 - Оновлено: [index.md](index.md)
+
+
+## [2026-12-10] ingest | Додано: КОМАНДА ОБІЙШЛА НАВІТЬ КЕМБРИДЖ: УКРАЇНСЬКІ СТУДЕНТИ-ФІЗИКИ (Лектор Михайло Висоцький)
+- Оброблено: [prykladna-fizyka-ta-mizhnarodnyi-turnir-fizykiv](../raw/2026-12-10/prykladna-fizyka-ta-mizhnarodnyi-turnir-fizykiv.md)
+- Створено: [prykladna-fizyka](concepts/prykladna-fizyka.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [matematyka-i-nauka](concepts/matematyka-i-nauka.md)
+- Оновлено: [index.md](index.md)
