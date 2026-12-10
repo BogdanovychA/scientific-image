@@ -575,3 +575,18 @@
 - Оновлено: [krotovi-nory](concepts/krotovi-nory.md)
 - Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
 - Оновлено: [index.md](index.md)
+
+
+## [2026-12-10] ingest | Додано: Як працює Всесвіт: простір, час, гравітація і квантова реальність | Михайло Висоцький | @pozaformula
+- Оброблено: [poza-formulamy-yak-pratsiuie-vsesvit](../raw/2026-12-10/poza-formulamy-yak-pratsiuie-vsesvit.md)
+- Оновлено: [istoryia-rozvytku-naukovoi-dumky](concepts/istoryia-rozvytku-naukovoi-dumky.md)
+- Оновлено: [naukova-revoliutsiia](concepts/naukova-revoliutsiia.md)
+- Оновлено: [naukovyi-metod](concepts/naukovyi-metod.md)
+- Оновлено: [elektromahnitna-kartyna-svitu](concepts/elektromahnitna-kartyna-svitu.md)
+- Оновлено: [kvantova-kartyna-svitu](concepts/kvantova-kartyna-svitu.md)
+- Оновлено: [kvantovyi-svit](concepts/kvantovyi-svit.md)
+- Оновлено: [hravitatsiia](concepts/hravitatsiia.md)
+- Оновлено: [chas](concepts/chas.md)
+- Оновлено: [temna-materiia](concepts/temna-materiia.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [index.md](index.md)
