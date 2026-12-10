@@ -566,3 +566,12 @@
 - Оновлено: [masa](concepts/masa.md)
 - Оновлено: [teoriia-velykoho-vybukhu](concepts/teoriia-velykoho-vybukhu.md)
 - Оновлено: [index.md](index.md)
+
+## [2026-12-10] ingest | Додано: Що таке час насправді? Чому «зараз» не існує і як чорна діра сповільнює час | Михайло Висоцький | Поза формулами
+- Оброблено: [poza-formulamy-shcho-take-chas-naspravdi](../raw/2026-12-10/poza-formulamy-shcho-take-chas-naspravdi.md)
+- Оновлено: [chas](concepts/chas.md)
+- Оновлено: [chorni-diry](concepts/chorni-diry.md)
+- Оновлено: [hravitatsiia](concepts/hravitatsiia.md)
+- Оновлено: [krotovi-nory](concepts/krotovi-nory.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [index.md](index.md)
