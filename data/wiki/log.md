@@ -497,3 +497,15 @@
 - Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
 - Оновлено: [matematyka-i-nauka](concepts/matematyka-i-nauka.md)
 - Оновлено: [index.md](index.md)
+
+
+## [2026-12-10] ingest | Додано: Ми нічого не знаємо про 96% Всесвіту. Михайло Висоцький про час, світло, зірки.
+- Оброблено: [zdorova-rozmova-96-vidsotkiv-vsesvitu-chas-svitlo-zirky](../raw/2026-12-10/zdorova-rozmova-96-vidsotkiv-vsesvitu-chas-svitlo-zirky.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [shtuchnyi-intelekt](concepts/shtuchnyi-intelekt.md)
+- Оновлено: [paradoks-fermi](concepts/paradoks-fermi.md)
+- Оновлено: [temna-materiia](concepts/temna-materiia.md)
+- Оновлено: [chas](concepts/chas.md)
+- Оновлено: [kvantova-kartyna-svitu](concepts/kvantova-kartyna-svitu.md)
+- Оновлено: [soniachna-systema](concepts/soniachna-systema.md)
+- Оновлено: [index.md](index.md)
