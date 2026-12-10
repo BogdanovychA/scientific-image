@@ -544,3 +544,13 @@
 ## [2026-12-10] ingest | Додано: Чи є в квантовій механіці місце для Бога? Фізик Михайло Висоцький. Релігія і наука | Страшно розумно
 - Оброблено: [interviu-bbc-strashno-rozumno-nauka-i-relihiia](../raw/2026-12-10/interviu-bbc-strashno-rozumno-nauka-i-relihiia.md)
 - Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+
+
+## [2026-12-10] ingest | Додано: ЧОМУ ВІЙНА ОБОВ’ЯЗКОВО ЗАКІНЧИТЬСЯ? Відомий фізик ВИСОЦЬКИЙ дав прогноз @scientific_image
+- Оброблено: [interviu-tsn-chomu-viina-oboviazkovo-zakinchytsia](../raw/2026-12-10/interviu-tsn-chomu-viina-oboviazkovo-zakinchytsia.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [synerhetyka-ta-teoriia-khaosu](concepts/synerhetyka-ta-teoriia-khaosu.md)
+- Оновлено: [radioaktyvnist](concepts/radioaktyvnist.md)
+- Оновлено: [entropiia](concepts/entropiia.md)
+- Оновлено: [shtuchnyi-intelekt](concepts/shtuchnyi-intelekt.md)
+- Оновлено: [index.md](index.md)
