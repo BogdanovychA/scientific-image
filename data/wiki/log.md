@@ -467,3 +467,25 @@
 - Оновлено: [informatsiia](concepts/informatsiia.md)
 - Оновлено: [entropiia](concepts/entropiia.md)
 - Оновлено: [index.md](index.md)
+
+
+## [2026-12-10] ingest | Додано: Звідки взявся Місяць? Що таке час? Яким буде кінець Світу? | Котик хоче знати #13
+- Оброблено: [kotyk-khoche-znaty-13-misiats-chas-kinets-svitu](../raw/2026-12-10/kotyk-khoche-znaty-13-misiats-chas-kinets-svitu.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [soniachna-systema](concepts/soniachna-systema.md)
+- Оновлено: [pozazemne-zhyttia-ta-tsyvilizatsii](concepts/pozazemne-zhyttia-ta-tsyvilizatsii.md)
+- Оновлено: [chas](concepts/chas.md)
+- Оновлено: [maibutnie-vsesvitu](concepts/maibutnie-vsesvitu.md)
+- Оновлено: [kvantovyi-svit](concepts/kvantovyi-svit.md)
+- Оновлено: [temna-materiia](concepts/temna-materiia.md)
+- Оновлено: [velykyi-adronnyi-kolaider](entities/velykyi-adronnyi-kolaider.md)
+- Оновлено: [index.md](index.md)
+
+
+## [2026-12-10] ingest | Додано: Кіт Белла та приховані параметри. Науково-популярна лекція.
+- Оброблено: [kit-bella-ta-prykhovani-parametry](../raw/2026-12-10/kit-bella-ta-prykhovani-parametry.md)
+- Створено: [nerivnist-bella-ta-interpretatsii-km](concepts/nerivnist-bella-ta-interpretatsii-km.md)
+- Оновлено: [kvantovyi-svit](concepts/kvantovyi-svit.md)
+- Оновлено: [kvantova-kartyna-svitu](concepts/kvantova-kartyna-svitu.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [index.md](index.md)
