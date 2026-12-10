@@ -590,3 +590,14 @@
 - Оновлено: [temna-materiia](concepts/temna-materiia.md)
 - Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
 - Оновлено: [index.md](index.md)
+
+
+## [2026-12-10] ingest | Додано: Як працює квантовий світ? Телепортація, заплутаність та мультивсесвіт | Михайло Висоцький
+- Оброблено: [poza-formulamy-yak-pratsiuie-kvantovyi-svit](../raw/2026-12-10/poza-formulamy-yak-pratsiuie-kvantovyi-svit.md)
+- Оновлено: [kvantovyi-svit](concepts/kvantovyi-svit.md)
+- Оновлено: [nerivnist-bella-ta-interpretatsii-km](concepts/nerivnist-bella-ta-interpretatsii-km.md)
+- Оновлено: [kvantovyi-mystytsyzm](concepts/kvantovyi-mystytsyzm.md)
+- Оновлено: [kvantova-kartyna-svitu](concepts/kvantova-kartyna-svitu.md)
+- Оновлено: [nadsvitlovi-yavyshcha](concepts/nadsvitlovi-yavyshcha.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [index.md](index.md)
