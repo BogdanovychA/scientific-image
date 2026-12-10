@@ -459,3 +459,11 @@
 - Оновлено: [mehasvit](concepts/mehasvit.md)
 - Оновлено: [lazery](concepts/lazery.md)
 - Оновлено: [index.md](index.md)
+
+## [2026-12-10] ingest | Додано: Американці сказали: А НАВІЩО ВАМ ТОЙ ЗБАГАЧЕНИЙ УРАН? ВІДДАЙТЕ НАМ! Висоцький @scientific_image
+- Оброблено: [interviu-tsn-viina-fizyka-synerhetyka](../raw/2026-12-10/interviu-tsn-viina-fizyka-synerhetyka.md)
+- Створено: [synerhetyka-ta-teoriia-khaosu](concepts/synerhetyka-ta-teoriia-khaosu.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [informatsiia](concepts/informatsiia.md)
+- Оновлено: [entropiia](concepts/entropiia.md)
+- Оновлено: [index.md](index.md)
