@@ -509,3 +509,13 @@
 - Оновлено: [kvantova-kartyna-svitu](concepts/kvantova-kartyna-svitu.md)
 - Оновлено: [soniachna-systema](concepts/soniachna-systema.md)
 - Оновлено: [index.md](index.md)
+
+
+## [2026-12-10] ingest | Додано: Михайло Висоцький — ПАРАДОКС КОСМІЧНОГО ПОРЯДКУ
+- Оброблено: [paradoks-kosmichnoho-poriadku-kosmozlit](../raw/2026-12-10/paradoks-kosmichnoho-poriadku-kosmozlit.md)
+- Оновлено: [entropiia](concepts/entropiia.md)
+- Оновлено: [chorni-diry](concepts/chorni-diry.md)
+- Оновлено: [bili-diry](concepts/bili-diry.md)
+- Оновлено: [velykyi-adronnyi-kolaider](entities/velykyi-adronnyi-kolaider.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [index.md](index.md)
