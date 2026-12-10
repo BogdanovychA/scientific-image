@@ -519,3 +519,15 @@
 - Оновлено: [velykyi-adronnyi-kolaider](entities/velykyi-adronnyi-kolaider.md)
 - Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
 - Оновлено: [index.md](index.md)
+
+
+## [2026-12-10] ingest | Додано: Теорія всього: чому дві головні теорії фізики суперечать одна одній | Михайло Висоцький | Поза формулами
+- Оброблено: [poza-formulamy-teoriia-vsoho-km-i-ztv](../raw/2026-12-10/poza-formulamy-teoriia-vsoho-km-i-ztv.md)
+- Створено: [teoriia-vsoho](concepts/teoriia-vsoho.md)
+- Оновлено: [hravitatsiia](concepts/hravitatsiia.md)
+- Оновлено: [temna-materiia](concepts/temna-materiia.md)
+- Оновлено: [teoriia-velykoho-vybukhu](concepts/teoriia-velykoho-vybukhu.md)
+- Оновлено: [chorni-diry](concepts/chorni-diry.md)
+- Оновлено: [velykyi-adronnyi-kolaider](entities/velykyi-adronnyi-kolaider.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [index.md](index.md)
