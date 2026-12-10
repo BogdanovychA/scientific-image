@@ -531,3 +531,11 @@
 - Оновлено: [velykyi-adronnyi-kolaider](entities/velykyi-adronnyi-kolaider.md)
 - Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
 - Оновлено: [index.md](index.md)
+
+
+## [2026-12-10] ingest | Додано: Фізик Михайло Висоцький про минуле, яке неможливо повернути, і життя після ракетного удару
+- Оброблено: [interviu-hovoryt-sukhanov-zhyttia-pislia-raketnoho-udaru](../raw/2026-12-10/interviu-hovoryt-sukhanov-zhyttia-pislia-raketnoho-udaru.md)
+- Оновлено: [mykhailo-vysotskyy](entities/mykhailo-vysotskyy.md)
+- Оновлено: [svidomist](concepts/svidomist.md)
+- Оновлено: [chas](concepts/chas.md)
+- Оновлено: [index.md](index.md)
